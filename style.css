@@ -1,0 +1,45 @@
+:root {
+    --color-A: #007bff; --color-B: #28a745; --color-C: #20c997; --color-D: #6f42c1;
+}
+
+body { background: #f8f9fa; }
+
+#contenedor-meses { width: 100%; margin: 0 auto; }
+
+@media (min-width: 768px) {
+    #contenedor-meses { max-width: 450px; }
+}
+
+.grid-calendario {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    border-top: 1px solid #000;
+    border-left: 1px solid #000;
+    background: #fff;
+}
+
+.celda-cabecera, .celda-dia {
+    border-right: 1px solid #000;
+    border-bottom: 1px solid #000;
+    text-align: center;
+}
+
+.celda-cabecera { background: #eee; font-weight: bold; font-size: 0.7rem; padding: 5px 0; }
+
+.celda-dia {
+    aspect-ratio: 1 / 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.vocal-A { color: var(--color-A); }
+.vocal-B { color: var(--color-B); }
+.vocal-C { color: var(--color-C); }
+.vocal-D { color: var(--color-D); }
+.texto-rojo { color: red !important; }
+
+.linea-nota { border-bottom: 1px solid #ddd; height: 15px; margin-top: 5px; }
